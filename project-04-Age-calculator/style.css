@@ -18,15 +18,16 @@ body{
 }
 
 .date_section {
-    margin: 32px 0px;
+    margin: 42px 0px;
 }
 
 h1{
     font-size: 42px;
 }
 input {
-     font-size: x-large;
+     font-size: xx-large;
 }
 button {
      font-size: x-large;
+     padding: 4px 10px;
 }
