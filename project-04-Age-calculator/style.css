@@ -1,3 +1,9 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body{
     margin:0;
     height:100vh;
@@ -12,12 +18,15 @@ body{
 }
 
 .date_section {
-    margin: 20px 0px;
+    margin: 32px 0px;
 }
 
+h1{
+    font-size: 42px;
+}
 input {
-     font-size: large;
+     font-size: x-large;
 }
 button {
-     font-size: large;
+     font-size: x-large;
 }

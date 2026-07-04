@@ -1,34 +1,28 @@
-const dob = document.getElementById("dob");
+const dt = document.getElementById("dt");
 const calculateBtn = document.getElementById("calculateBtn");
 const result = document.getElementById("result");
 
 calculateBtn.addEventListener("click", () => {
-    if (dob.value === "") {
+
+    if (dt.value === "") {
         result.textContent = "Please select your Date of Birth.";
         return;
     }
 
-    const birthDate = new Date(dob.value);
+    const birthDate = new Date(dt.value);
     const today = new Date();
 
-    // Calculate Years
     let age = today.getFullYear() - birthDate.getFullYear();
 
-    const birthdayThisYear = new Date(
-        today.getFullYear(),
-        birthDate.getMonth(),
-        birthDate.getDate()
-    );
+    const month = today.getMonth() - birthDate.getMonth();
 
-    
-    if (today < birthdayThisYear) {
+    if (
+        month < 0 ||
+        (month === 0 && today.getDate() < birthDate.getDate())
+    ) {
         age--;
-        birthdayThisYear.setFullYear(today.getFullYear() - 1);
     }
 
-    // Calculate Days 
-    const oneDay = 1000 * 60 * 60 * 24;
-    const days = Math.floor((today - birthdayThisYear) / oneDay);
+    result.textContent = `Your Age: ${age} Years`;
 
-    result.textContent = `Your Age: ${age} Years ${days} Days`;
 });

@@ -1,11 +1,18 @@
 const quotes = [
-    "Believe in yourself.",
-    "Simplicity is the ultimate sophistication.",
-    "Never give up.",
-    "Dream big and dare to fail.",
-    "Success comes from hard work.",
-    "Every day is a new beginning."
+   "Believe in yourself.", 
+   "All that gllitters is not gold",
+   "Stay hungry, stay foolish.",
+   "Success is not final.",
+   "Grasp all lose all",
+   "Dream big and dare to fail.",
+   "Do what you can.",
+   "The best way to begin is to begin.",
+   "Action beats intention.",
+   "Progress, not perfection.",
+   "Be the reason someone smiles.",
+   "Every moment matters.",
 ];
+
 
 const quote = document.getElementById("quote");
 const btn = document.getElementById("btn");

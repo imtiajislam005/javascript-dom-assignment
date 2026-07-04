@@ -22,10 +22,12 @@ body{
     box-shadow:0 0 10px rgba(0,0,0,.2);
 }
 
+h1{
+    margin-bottom: 42px;
+}
 #quote{
-    margin:20px 0;
-    font-size:22px;
-    min-height:70px;
+    margin: 32px;
+    font-size:22px; 
 }
 
 button{
